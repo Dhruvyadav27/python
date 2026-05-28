@@ -3,7 +3,7 @@
 hello
 kaise ho
 '''
-a=123     #here a and are variable
+a=123     #here a and b are variable
 print(a)
 b="naman"
 print(b)
